@@ -1,1 +1,3 @@
-Welcome to the artikjs wiki!
+# Welcome to the Artik.js wiki!
+
+* [DOM](https://github.com/frederic2ec/artikjs/wiki)
